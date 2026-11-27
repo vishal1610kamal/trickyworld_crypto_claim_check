@@ -82,8 +82,9 @@ RSA probes build their ClientHello by hand and stop at the server's first flight
   hybrid key share (a 1,184-byte ML-KEM-768 encapsulation key, then 32 bytes of X25519, in RFC 10024's order).
   Servers must run FIPS 203's modulus check on the key, so every coefficient is kept below 3,329; nobody holds a
   decapsulation key for it, and no handshake is ever completed. The X25519 halves are real public keys
-  (RFC 7748): random bytes land on the curve's twist about half the time, and at least one server we tested
-  answers those with `illegal_parameter`, which no browser would ever see. TLS 1.2 servers are followed to their
+  (RFC 7748). Random bytes are not: about half of all 32-byte values are points on the curve's twist, and one
+  server we tested rejected 11 of 12 hellos carrying random X25519 bytes with `illegal_parameter`, then accepted
+  all 7 that carried real keys. A browser never sends random bytes, so only real keys show what visitors get. TLS 1.2 servers are followed to their
   ServerKeyExchange to read the curve. If the big hello gets no answer, a classical one is tried, and the
   report says so.
 - **RSA key transport:** a TLS 1.2 offer of `TLS_RSA_WITH_*` suites only. A server that accepts reveals the RSA

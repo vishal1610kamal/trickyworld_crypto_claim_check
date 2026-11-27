@@ -78,7 +78,8 @@ def x25519(scalar: bytes, u: bytes) -> bytes:
 
 def x25519_public_key(rand=secrets.token_bytes) -> bytes:
     """A real public key: a random scalar times the base point. Random bytes would not do: about half of all
-    u-coordinates lie on the curve's twist, and strict servers reject them with illegal_parameter (seen live)."""
+    u-coordinates lie on the curve's twist, and one live server rejected most hellos carrying random bytes with
+    illegal_parameter while accepting every hello with real keys."""
     return x25519(rand(32), (9).to_bytes(32, "little"))
 
 
