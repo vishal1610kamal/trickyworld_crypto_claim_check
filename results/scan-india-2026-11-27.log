@@ -1,0 +1,345 @@
+2026-11-27T10:35:32Z start
+www.onlinesbi.sbi:443
+  TLS TLS 1.3, key exchange x25519
+  RSA key transport: refused
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by DigiCert EV RSA CA G2
+  - Key exchange x25519 only: safe against a factoring break; recorded sessions open if elliptic-curve discrete logs fall (to a quantum computer or a new algorithm).
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer DigiCert EV RSA CA G2 signs with RSA with SHA-256: the chain also leans on RSA.
+sbi.co.in:443
+  TLS TLS 1.3, key exchange x25519
+  RSA key transport: ACCEPTED (TLS_RSA_WITH_AES_128_GCM_SHA256, RSA 2048 bits certificate)
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by Entrust DV TLS Issuing RSA CA 2
+  - Key exchange x25519 only: safe against a factoring break; recorded sessions open if elliptic-curve discrete logs fall (to a quantum computer or a new algorithm).
+  - Accepts RSA key transport (TLS_RSA_WITH_AES_128_GCM_SHA256) with an RSA 2048 bits certificate: a recorded session negotiated this way opens to anyone who can factor that key, years later.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer Entrust DV TLS Issuing RSA CA 2 signs with RSA with SHA-256: the chain also leans on RSA.
+www.hdfcbank.com:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: refused
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by GeoTrust TLS RSA CA G1
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer GeoTrust TLS RSA CA G1 signs with RSA with SHA-256: the chain also leans on RSA.
+netbanking.hdfcbank.com:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: refused
+  certificate: EC P-256, signed with ECDSA with SHA-384 by YE2
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key EC P-256: exposed only if elliptic-curve discrete logs fall.
+www.icicibank.com:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: refused
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by Sectigo Public Server Authentication CA OV R36
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer Sectigo Public Server Authentication CA OV R36 signs with RSA with SHA-256: the chain also leans on RSA.
+infinity.icicibank.com:443
+  TLS TLS 1.2, key exchange secp256r1
+  RSA key transport: refused
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by Sectigo Public Server Authentication CA OV R36
+  - Key exchange secp256r1 only: safe against a factoring break; recorded sessions open if elliptic-curve discrete logs fall (to a quantum computer or a new algorithm).
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer Sectigo Public Server Authentication CA OV R36 signs with RSA with SHA-256: the chain also leans on RSA.
+www.axisbank.com:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: refused
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by GeoTrust TLS RSA CA G1
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer GeoTrust TLS RSA CA G1 signs with RSA with SHA-256: the chain also leans on RSA.
+www.kotak.com:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: refused
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by YR1
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer YR1 signs with RSA with SHA-256: the chain also leans on RSA.
+www.pnbindia.in:443
+  TLS TLS 1.3, key exchange x25519
+  RSA key transport: refused
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by GlobalSign GCC R3 EV TLS CA 2025
+  - Key exchange x25519 only: safe against a factoring break; recorded sessions open if elliptic-curve discrete logs fall (to a quantum computer or a new algorithm).
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer GlobalSign GCC R3 EV TLS CA 2025 signs with RSA with SHA-256: the chain also leans on RSA.
+www.bankofbaroda.in:443
+  TLS TLS 1.3, key exchange x25519
+  RSA key transport: refused
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by GlobalSign RSA OV SSL CA 2018
+  - Key exchange x25519 only: safe against a factoring break; recorded sessions open if elliptic-curve discrete logs fall (to a quantum computer or a new algorithm).
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer GlobalSign RSA OV SSL CA 2018 signs with RSA with SHA-256: the chain also leans on RSA.
+www.canarabank.com:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: refused
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by Amazon RSA 2048 M04
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer Amazon RSA 2048 M04 signs with RSA with SHA-256: the chain also leans on RSA.
+www.unionbankofindia.co.in:443
+  TLS ?, key exchange ?
+  RSA key transport: unknown
+  ! key exchange probe: timed out
+  ! RSA key exchange probe: timed out
+  ! certificate: timed out
+www.idfcfirstbank.com:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: refused
+  certificate: EC P-256, signed with ECDSA with SHA-256 by Sectigo Public Server Authentication CA EV E36
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key EC P-256: exposed only if elliptic-curve discrete logs fall.
+www.indusind.com:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: refused
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by Sectigo Public Server Authentication CA OV R36
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer Sectigo Public Server Authentication CA OV R36 signs with RSA with SHA-256: the chain also leans on RSA.
+www.yesbank.in:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: refused
+  certificate: EC P-256, signed with ECDSA with SHA-384 by DigiCert Global G3 TLS ECC SHA384 2020 CA1
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key EC P-256: exposed only if elliptic-curve discrete logs fall.
+www.incometax.gov.in:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: refused
+  certificate: EC P-256, signed with ECDSA with SHA-384 by DigiCert Global G3 TLS ECC SHA384 2020 CA1
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key EC P-256: exposed only if elliptic-curve discrete logs fall.
+uidai.gov.in:443
+  TLS TLS 1.3, key exchange x25519
+  RSA key transport: ACCEPTED (TLS_RSA_WITH_AES_256_GCM_SHA384, RSA 2048 bits certificate)
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by Sectigo Public Server Authentication CA OV R36
+  - Key exchange x25519 only: safe against a factoring break; recorded sessions open if elliptic-curve discrete logs fall (to a quantum computer or a new algorithm).
+  - Accepts RSA key transport (TLS_RSA_WITH_AES_256_GCM_SHA384) with an RSA 2048 bits certificate: a recorded session negotiated this way opens to anyone who can factor that key, years later.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer Sectigo Public Server Authentication CA OV R36 signs with RSA with SHA-256: the chain also leans on RSA.
+www.digilocker.gov.in:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: refused
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by RapidSSL TLS RSA CA G1
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer RapidSSL TLS RSA CA G1 signs with RSA with SHA-256: the chain also leans on RSA.
+www.india.gov.in:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: refused
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by YR2
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer YR2 signs with RSA with SHA-256: the chain also leans on RSA.
+www.irctc.co.in:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: refused
+  certificate: EC P-256, signed with ECDSA with SHA-384 by DigiCert Global G3 TLS ECC SHA384 2020 CA1
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key EC P-256: exposed only if elliptic-curve discrete logs fall.
+www.gst.gov.in:443
+  TLS TLS 1.2, key exchange secp256r1
+  RSA key transport: refused
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by GlobalSign RSA OV SSL CA 2018
+  - Key exchange secp256r1 only: safe against a factoring break; recorded sessions open if elliptic-curve discrete logs fall (to a quantum computer or a new algorithm).
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer GlobalSign RSA OV SSL CA 2018 signs with RSA with SHA-256: the chain also leans on RSA.
+www.epfindia.gov.in:443
+  TLS TLS 1.3, key exchange x25519
+  RSA key transport: refused
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by GeoTrust TLS RSA CA G1
+  - Key exchange x25519 only: safe against a factoring break; recorded sessions open if elliptic-curve discrete logs fall (to a quantum computer or a new algorithm).
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer GeoTrust TLS RSA CA G1 signs with RSA with SHA-256: the chain also leans on RSA.
+www.rbi.org.in:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: refused
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by GeoTrust TLS RSA CA G1
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer GeoTrust TLS RSA CA G1 signs with RSA with SHA-256: the chain also leans on RSA.
+www.npci.org.in:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: refused
+  certificate: EC P-256, signed with ECDSA with SHA-384 by DigiCert Global G3 TLS ECC SHA384 2020 CA1
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key EC P-256: exposed only if elliptic-curve discrete logs fall.
+www.cert-in.org.in:443
+  TLS TLS 1.3, key exchange x25519
+  RSA key transport: refused
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by GeoTrust TLS RSA CA G1
+  - Key exchange x25519 only: safe against a factoring break; recorded sessions open if elliptic-curve discrete logs fall (to a quantum computer or a new algorithm).
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer GeoTrust TLS RSA CA G1 signs with RSA with SHA-256: the chain also leans on RSA.
+www.passportindia.gov.in:443
+  TLS TLS 1.2, key exchange secp256r1
+  RSA key transport: refused
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by GeoTrust TLS RSA CA G1
+  - Key exchange secp256r1 only: safe against a factoring break; recorded sessions open if elliptic-curve discrete logs fall (to a quantum computer or a new algorithm).
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer GeoTrust TLS RSA CA G1 signs with RSA with SHA-256: the chain also leans on RSA.
+www.mygov.in:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: refused
+  certificate: EC P-256, signed with ECDSA with SHA-384 by DigiCert Global G3 TLS ECC SHA384 2020 CA1
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key EC P-256: exposed only if elliptic-curve discrete logs fall.
+paytm.com:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: refused
+  certificate: EC P-256, signed with ECDSA with SHA-384 by GeoTrust G3 TLS ECC P-384 SHA384 2026 CA1
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key EC P-256: exposed only if elliptic-curve discrete logs fall.
+www.phonepe.com:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: ACCEPTED (TLS_RSA_WITH_AES_128_GCM_SHA256, RSA 2048 bits certificate)
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by GoDaddy TLS Intermediate CA DV - R1v1
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Accepts RSA key transport (TLS_RSA_WITH_AES_128_GCM_SHA256) with an RSA 2048 bits certificate: a recorded session negotiated this way opens to anyone who can factor that key, years later.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer GoDaddy TLS Intermediate CA DV - R1v1 signs with RSA with SHA-256: the chain also leans on RSA.
+www.razorpay.com:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: refused
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by Amazon RSA 2048 M04
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer Amazon RSA 2048 M04 signs with RSA with SHA-256: the chain also leans on RSA.
+www.flipkart.com:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: refused
+  certificate: EC P-256, signed with ECDSA with SHA-384 by DigiCert Global G3 TLS ECC SHA384 2020 CA1
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key EC P-256: exposed only if elliptic-curve discrete logs fall.
+www.amazon.in:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: ACCEPTED (TLS_RSA_WITH_AES_128_GCM_SHA256, RSA 2048 bits certificate)
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by Amazon RSA 2048 M01
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Accepts RSA key transport (TLS_RSA_WITH_AES_128_GCM_SHA256) with an RSA 2048 bits certificate: a recorded session negotiated this way opens to anyone who can factor that key, years later.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer Amazon RSA 2048 M01 signs with RSA with SHA-256: the chain also leans on RSA.
+www.myntra.com:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: refused
+  certificate: EC P-256, signed with ECDSA with SHA-384 by GlobalSign GCC E46 OV TLS CA 2025
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key EC P-256: exposed only if elliptic-curve discrete logs fall.
+www.zomato.com:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: refused
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by DigiCert Global G2 TLS RSA SHA256 2020 CA1
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer DigiCert Global G2 TLS RSA SHA256 2020 CA1 signs with RSA with SHA-256: the chain also leans on RSA.
+www.swiggy.com:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: ACCEPTED (TLS_RSA_WITH_AES_128_GCM_SHA256, RSA 2048 bits certificate)
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by GoDaddy TLS Intermediate CA OV - R1v1
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Accepts RSA key transport (TLS_RSA_WITH_AES_128_GCM_SHA256) with an RSA 2048 bits certificate: a recorded session negotiated this way opens to anyone who can factor that key, years later.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer GoDaddy TLS Intermediate CA OV - R1v1 signs with RSA with SHA-256: the chain also leans on RSA.
+www.makemytrip.com:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: refused
+  certificate: EC P-256, signed with ECDSA with SHA-384 by DigiCert Global G3 TLS ECC SHA384 2020 CA1
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key EC P-256: exposed only if elliptic-curve discrete logs fall.
+www.jio.com:443
+  TLS TLS 1.2, key exchange secp256r1
+  RSA key transport: ACCEPTED (TLS_RSA_WITH_AES_256_CBC_SHA, RSA 2048 bits certificate)
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by GlobalSign RSA OV SSL CA 2018
+  - Key exchange secp256r1 only: safe against a factoring break; recorded sessions open if elliptic-curve discrete logs fall (to a quantum computer or a new algorithm).
+  - Accepts RSA key transport (TLS_RSA_WITH_AES_256_CBC_SHA) with an RSA 2048 bits certificate: a recorded session negotiated this way opens to anyone who can factor that key, years later.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer GlobalSign RSA OV SSL CA 2018 signs with RSA with SHA-256: the chain also leans on RSA.
+www.airtel.in:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: refused
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by YR2
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer YR2 signs with RSA with SHA-256: the chain also leans on RSA.
+www.google.com:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: ACCEPTED (TLS_RSA_WITH_AES_128_GCM_SHA256, RSA 2048 bits certificate)
+  certificate: EC P-256, signed with ECDSA with SHA-256 by WE2
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Accepts RSA key transport (TLS_RSA_WITH_AES_128_GCM_SHA256) with an RSA 2048 bits certificate: a recorded session negotiated this way opens to anyone who can factor that key, years later.
+  - Certificate key EC P-256: exposed only if elliptic-curve discrete logs fall.
+www.cloudflare.com:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: ACCEPTED (TLS_RSA_WITH_AES_128_GCM_SHA256, RSA 2048 bits certificate)
+  certificate: EC P-256, signed with ECDSA with SHA-256 by WE1
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Accepts RSA key transport (TLS_RSA_WITH_AES_128_GCM_SHA256) with an RSA 2048 bits certificate: a recorded session negotiated this way opens to anyone who can factor that key, years later.
+  - Certificate key EC P-256: exposed only if elliptic-curve discrete logs fall.
+www.microsoft.com:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: ACCEPTED (TLS_RSA_WITH_AES_256_GCM_SHA384, RSA 2048 bits certificate)
+  certificate: RSA 2048 bits, signed with RSA with SHA-384 by Microsoft TLS G2 RSA CA OCSP 04
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Accepts RSA key transport (TLS_RSA_WITH_AES_256_GCM_SHA384) with an RSA 2048 bits certificate: a recorded session negotiated this way opens to anyone who can factor that key, years later.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer Microsoft TLS G2 RSA CA OCSP 04 signs with RSA with SHA-384: the chain also leans on RSA.
+www.apple.com:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: ACCEPTED (TLS_RSA_WITH_AES_256_GCM_SHA384, RSA 2048 bits certificate)
+  certificate: RSA 2048 bits, signed with RSA with SHA-256 by Apple Public EV Server RSA CA 1 - G1
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Accepts RSA key transport (TLS_RSA_WITH_AES_256_GCM_SHA384) with an RSA 2048 bits certificate: a recorded session negotiated this way opens to anyone who can factor that key, years later.
+  - Certificate key RSA 2048 bits: a factoring break would let someone impersonate the site.
+  - Issuer Apple Public EV Server RSA CA 1 - G1 signs with RSA with SHA-256: the chain also leans on RSA.
+github.com:443
+  TLS TLS 1.3, key exchange x25519
+  RSA key transport: ACCEPTED (TLS_RSA_WITH_AES_128_GCM_SHA256, RSA 4096 bits certificate)
+  certificate: EC P-256, signed with ECDSA with SHA-256 by Sectigo Public Server Authentication CA DV E36
+  - Key exchange x25519 only: safe against a factoring break; recorded sessions open if elliptic-curve discrete logs fall (to a quantum computer or a new algorithm).
+  - Accepts RSA key transport (TLS_RSA_WITH_AES_128_GCM_SHA256) with an RSA 4096 bits certificate: a recorded session negotiated this way opens to anyone who can factor that key, years later.
+  - Certificate key EC P-256: exposed only if elliptic-curve discrete logs fall.
+www.wikipedia.org:443
+  TLS TLS 1.3, key exchange x25519
+  RSA key transport: refused
+  certificate: EC P-256, signed with ECDSA with SHA-384 by YE2
+  - Key exchange x25519 only: safe against a factoring break; recorded sessions open if elliptic-curve discrete logs fall (to a quantum computer or a new algorithm).
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key EC P-256: exposed only if elliptic-curve discrete logs fall.
+www.trickyworld.in:443
+  TLS TLS 1.3, key exchange X25519MLKEM768 (post-quantum hybrid)
+  RSA key transport: refused
+  certificate: EC P-256, signed with ECDSA with SHA-384 by YE2
+  - Key exchange X25519MLKEM768: recorded sessions stay sealed unless ML-KEM and X25519 both fall.
+  - Refuses RSA key transport: a factoring break can't open recorded sessions.
+  - Certificate key EC P-256: exposed only if elliptic-curve discrete logs fall.
+exit 3
+2026-11-27T10:37:17Z end

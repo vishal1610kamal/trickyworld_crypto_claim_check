@@ -1,0 +1,50 @@
+# Major Indian sites checked on 27 November 2026 (one connection per probe, three probes per host)
+# Banks
+www.onlinesbi.sbi
+sbi.co.in
+www.hdfcbank.com
+netbanking.hdfcbank.com
+www.icicibank.com
+infinity.icicibank.com
+www.axisbank.com
+www.kotak.com
+www.pnbindia.in
+www.bankofbaroda.in
+www.canarabank.com
+www.unionbankofindia.co.in
+www.idfcfirstbank.com
+www.indusind.com
+www.yesbank.in
+# Government and regulators
+www.incometax.gov.in
+uidai.gov.in
+www.digilocker.gov.in
+www.india.gov.in
+www.irctc.co.in
+www.gst.gov.in
+www.epfindia.gov.in
+www.rbi.org.in
+www.npci.org.in
+www.cert-in.org.in
+www.passportindia.gov.in
+www.mygov.in
+# Payments, shopping, telecom
+paytm.com
+www.phonepe.com
+www.razorpay.com
+www.flipkart.com
+www.amazon.in
+www.myntra.com
+www.zomato.com
+www.swiggy.com
+www.makemytrip.com
+www.jio.com
+www.airtel.in
+# Global reference points
+www.google.com
+www.cloudflare.com
+www.microsoft.com
+www.apple.com
+github.com
+www.wikipedia.org
+www.trickyworld.in
