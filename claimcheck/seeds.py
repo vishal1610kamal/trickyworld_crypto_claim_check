@@ -154,11 +154,10 @@ def lines() -> list[str]:
     for curve in CURVES:
         r = check(curve)
         mark = "MATCH" if r.seed_matches else "DIFFERENT"
-        extra = ""
+        out.append(f"  {curve.name:<6} {curve.when} #{curve.candidate:<5} {r.regenerated}  {mark}")
         if curve.p:
-            extra = "; SHA-1(seed) gives the published c: %s; b^2*c = -27 mod p: %s" % (
-                "yes" if r.c_matches else "NO", "yes" if r.curve_equation else "NO")
-        out.append(f"  {curve.name:<6} {curve.when} #{curve.candidate:<5} {r.regenerated}  {mark}{extra}")
+            out.append("         SHA-1(seed) gives the published c: %s; b^2*c = -27 mod p: %s" % (
+                "yes" if r.c_matches else "NO", "yes" if r.curve_equation else "NO"))
     for name, seed in UNEXPLAINED.items():
         out.append(f"  {name:<6} {seed}  still unexplained (no timestamp reported)")
     return out

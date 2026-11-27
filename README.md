@@ -65,7 +65,8 @@ optimised; its result is about the shape of the curve, which is why it matters t
 ```
 $ python3 -m claimcheck seeds
 Seeds regenerated from srand48(<UTC time>) and lrand48(), compared with FIPS 186-4 Appendix D.1.2:
-  P-256  1997-08-16 01:52:34 #1842  c49d360886e704936a6678e1139d26b7819f7e90  MATCH; SHA-1(seed) gives the published c: yes; b^2*c = -27 mod p: yes
+  P-256  1997-08-16 01:52:34 #1842  c49d360886e704936a6678e1139d26b7819f7e90  MATCH
+         SHA-1(seed) gives the published c: yes; b^2*c = -27 mod p: yes
   ...
   B-163  85e25bfe5c86226cdb12016f7553f9d0e693a268  still unexplained (no timestamp reported)
 ```
